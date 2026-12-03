@@ -32,7 +32,7 @@
   "184": 1,
   "98": 1
  },
- "generated": "2026-12-03T18:43:03+00:00",
+ "generated": "2026-12-03T18:27:07+00:00",
  "network": "testnet",
  "rates": {
   "citizenBonus": 0.1,
@@ -448,12 +448,12 @@
    "citizenship": 1000,
    "country": 1,
    "handle": "solanalostboy",
-   "holding": 27596.94,
+   "holding": 27594.36,
    "quest": 2000,
    "questVerdict": null,
    "seatBank": 15000,
    "seats": 3,
-   "total": 47727,
+   "total": 47724,
    "trade": 2130
   },
   "0xae65583fa86a32f513ebee265ea91515ca2aa84b": {
@@ -490,12 +490,12 @@
    "citizenship": 0,
    "country": null,
    "handle": null,
-   "holding": 500.53,
+   "holding": 500.49,
    "quest": 0,
    "questVerdict": null,
    "seatBank": 0,
    "seats": 0,
-   "total": 541,
+   "total": 540,
    "trade": 40
   }
  }
