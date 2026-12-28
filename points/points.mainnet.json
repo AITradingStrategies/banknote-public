@@ -30,7 +30,7 @@
   "184": 2,
   "35": 2
  },
- "generated": "2026-12-27T20:44:07+00:00",
+ "generated": "2026-12-28T19:06:30+00:00",
  "network": "mainnet",
  "rates": {
   "citizenBonus": 0.1,
@@ -492,12 +492,12 @@
    "citizenship": 1000,
    "country": 184,
    "handle": null,
-   "holding": 6247.89,
+   "holding": 6298.61,
    "quest": 0,
    "questVerdict": null,
    "seatBank": 40000,
    "seats": 8,
-   "total": 47662,
+   "total": 47713,
    "trade": 415
   },
   "0x6947fc8d4661b205916907a1c486328cea8ba041": {
@@ -534,12 +534,12 @@
    "citizenship": 1000,
    "country": 184,
    "handle": null,
-   "holding": 899.46,
+   "holding": 904.79,
    "quest": 2000,
    "questVerdict": "gone",
    "seatBank": 10000,
    "seats": 2,
-   "total": 19057,
+   "total": 19062,
    "trade": 5157
   },
   "0xd376f87249f959555efd518129e29d4d792d4847": {
@@ -548,7 +548,7 @@
    "citizenship": 1000,
    "country": 166,
    "handle": "armadsjt",
-   "holding": 2261.02,
+   "holding": 2261.08,
    "quest": 2000,
    "questVerdict": "ok",
    "seatBank": 100000,
